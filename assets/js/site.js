@@ -101,7 +101,7 @@
       var label = button.textContent;
       button.textContent = "Sending…";
 
-      fetch("/api/contact", {
+      fetch("/api/contact/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ form: form.getAttribute("data-form"), fields: list, website: trap ? trap.value : "" })

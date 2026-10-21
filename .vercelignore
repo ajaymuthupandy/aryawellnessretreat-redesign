@@ -1,0 +1,9 @@
+# Sources and tooling stay local; only the built site is deployed.
+_src/
+audit/
+build.py
+optimize_assets.py
+*.md
+
+# Plaster-wall hero image is not used by any page at the moment (master kept in _src/img/deco)
+assets/img/deco/wall.webp
